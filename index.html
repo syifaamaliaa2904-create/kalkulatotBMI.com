@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Galaxy Pro</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🌌 BACKGROUND -->
+<div class="galaxy">
+    <div class="stars"></div>
+    <div class="stars small"></div>
+    <div class="shooting-star"></div>
+
+    <!-- 🪐 SATURN -->
+    <div class="planet1"></div>
+</div>
+
+<!-- 💎 UI -->
+<div class="container">
+    <h1>Kalkulator BMI</h1>
+    <p class="subtitle">Galaxy Version 🌌</p>
+
+    <div class="input-group">
+        <div class="input-box">
+            <label>Berat (kg)</label>
+            <input type="number" id="weight">
+        </div>
+
+        <div class="input-box">
+            <label>Tinggi (cm)</label>
+            <input type="number" id="height">
+        </div>
+    </div>
+
+    <div class="button-group">
+        <button class="btn hitung" onclick="calculateBMI()">Hitung</button>
+        <button class="btn reset" onclick="resetForm()">Reset</button>
+    </div>
+
+    <div class="result-section">
+        <p>Hasil BMI:</p>
+        <div class="bmi-value" id="bmiOutput">0.0</div>
+        <div class="category" id="categoryOutput">--</div>
+
+        <div class="range-bar">
+            <div class="pointer" id="pointer"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
